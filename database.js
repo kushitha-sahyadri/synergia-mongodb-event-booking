@@ -16,15 +16,15 @@ async function run() {
     try {
       await client.connect();
       await client.db("admin").command({ ping: 1 });
-      console.log("✅ Pinged your deployment. You successfully connected to MongoDB!");
+      console.log("Pinged your deployment. You successfully connected to MongoDB!");
   
-      // Start Express server **after** successful connection
+    
       app.listen(3005, () => {
-        console.log("🚀 Server started on port 3005");
+        console.log(" Server started on port 3005");
       });
   
     } catch (err) {
-      console.error("❌ Error connecting to MongoDB:", err);
+      console.error("Error connecting to MongoDB:", err);
     }
   }
   run();
